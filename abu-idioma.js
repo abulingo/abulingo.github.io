@@ -375,9 +375,9 @@
     } catch {}
     document.documentElement.setAttribute('data-aprende', 'es');
     const css = document.createElement('style');
-    // English Town (juego) y English Street (juego2) arman frases con la
-    // gramática del inglés: todavía no tienen versión para aprender español.
-    css.textContent = '[data-menu="juego"],[data-menu="juego2"]{display:none!important}';
+    // English Town (juego), English Street (juego2) y Maple Town (juego6) arman
+    // frases con la gramática del inglés: todavía no tienen versión para aprender español.
+    css.textContent = '[data-menu="juego"],[data-menu="juego2"],[data-menu="juego6"]{display:none!important}';
     document.head.appendChild(css);
     document.documentElement.lang = 'en';
     iniciarTraductor();

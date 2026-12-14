@@ -121,7 +121,7 @@
 
   // Páginas del sitio: cada una y sus <script src> / <link href> propios.
   const PAGINAS = ['abulingo.html', 'listening.html', 'pronunciacion.html', 'gramatica.html', 'fonetica.html',
-    'mundo_ingles.html', 'juego2.html', 'juego3.html', 'juego4.html', 'juego5.html', 'verificar.html'];
+    'mundo_ingles.html', 'juego2.html', 'juego3.html', 'juego4.html', 'juego5.html', 'maple-town.html', 'verificar.html'];
   async function guardarPaginas() {
     const cache = await caches.open(CACHE_PAGINAS);
     const extra = new Set(['/logo_abulingo.png', '/favicon.svg', '/icono.png']);

@@ -706,6 +706,7 @@
     juego3: 'juego3.html',
     juego4: 'juego4.html',
     juego5: 'juego5.html',
+    juego6: 'maple-town.html',
     fonetica: 'fonetica.html'
   };
 
